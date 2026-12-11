@@ -1,7 +1,8 @@
 # personal-finance-tracker
 A React and Spring Boot application with JWT-based user registration and login.
-The dashboard is currently a UI scaffold; transaction management is not yet
-connected to a backend API.
+The dashboard UI is developed and implemented components, layouts, styling, and interactions.
+The interface is ready for backend integration, API connectivity, and functional testing.
+Transaction management is connected to a backend API.
 
 ## Features
 - User registration and login
